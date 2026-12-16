@@ -12,5 +12,6 @@ struct Main: View {
         )
             .storeProvider(store)
             .formStyle(.modern)
+            .tint(.blue)
     }
 }
